@@ -1,0 +1,68 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4 fw-bold text-primary">🍽️ Sistema de Restaurante</h1>
+    <p class="lead text-muted">Gestión completa de categorías, productos, clientes y pedidos</p>
+    <hr class="my-4" />
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <h1 class="display-4">📋</h1>
+                <h5 class="card-title fw-bold">Categorías</h5>
+                <p class="card-text text-muted">Administra las categorías del menú: Bebidas, Platos Fuertes, Postres y más.</p>
+                <a asp-controller="Categorias" asp-action="Index" class="btn btn-outline-primary">Ver Categorías</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <h1 class="display-4">🍔</h1>
+                <h5 class="card-title fw-bold">Productos</h5>
+                <p class="card-text text-muted">Gestiona los productos disponibles con sus precios y categorías asignadas.</p>
+                <a asp-controller="Productos" asp-action="Index" class="btn btn-outline-success">Ver Productos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <h1 class="display-4">👥</h1>
+                <h5 class="card-title fw-bold">Clientes</h5>
+                <p class="card-text text-muted">Registro de clientes con su información de contacto y dirección.</p>
+                <a asp-controller="Clientes" asp-action="Index" class="btn btn-outline-info">Ver Clientes</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <h1 class="display-4">🧾</h1>
+                <h5 class="card-title fw-bold">Pedidos</h5>
+                <p class="card-text text-muted">Controla los pedidos realizados por cada cliente, con fecha, total y estado.</p>
+                <a asp-controller="Pedidos" asp-action="Index" class="btn btn-outline-warning">Ver Pedidos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+                <h1 class="display-4">📦</h1>
+                <h5 class="card-title fw-bold">Detalle de Pedidos</h5>
+                <p class="card-text text-muted">Revisa los productos incluidos en cada pedido con cantidades y subtotales.</p>
+                <a asp-controller="DetallePedidos" asp-action="Index" class="btn btn-outline-danger">Ver Detalles</a>
+            </div>
+        </div>
+    </div>
+</div>
